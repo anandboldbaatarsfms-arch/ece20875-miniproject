@@ -1,13 +1,9 @@
-import pandas
+import numpy as np
+import pandas as pd
 
-''' 
-The following is the starting code for path2 for data reading to make your first step easier.
-'dataset_2' is the clean data for path1.
-'''
-dataset_2 = pandas.read_csv('NYC_Bicycle_Counts_2016.csv')
-dataset_2['Brooklyn Bridge']      = pandas.to_numeric(dataset_2['Brooklyn Bridge'].replace(',','', regex=True))
-dataset_2['Manhattan Bridge']     = pandas.to_numeric(dataset_2['Manhattan Bridge'].replace(',','', regex=True))
-dataset_2['Queensboro Bridge']    = pandas.to_numeric(dataset_2['Queensboro Bridge'].replace(',','', regex=True))
-dataset_2['Williamsburg Bridge']  = pandas.to_numeric(dataset_2['Williamsburg Bridge'].replace(',','', regex=True))
-dataset_2['Williamsburg Bridge']  = pandas.to_numeric(dataset_2['Williamsburg Bridge'].replace(',','', regex=True))
-# print(dataset_2.to_string()) #This line will print out your data
+df = pd.read_csv('nyc_bicycle_counts_2016.csv', thousands = ',')
+
+bridges = ['Brooklyn Bridge', 'Manhattan Bridge', 'Williamsburg Bridge', 'Queensboro Bridge']
+
+print(df.dtypes)
+print(df.describe().T.round(1))
