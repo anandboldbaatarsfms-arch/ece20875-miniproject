@@ -1,3 +1,6 @@
+# ECE 20875 Mini Project - Path 2: NYC Bicycle Counts
+# Andy Boldbaatar (aboldbaa)
+
 import numpy as np
 import pandas as pd
 from sklearn.linear_model import LinearRegression
@@ -46,7 +49,7 @@ plt.ylabel('Test r2')
 plt.title('Q1: Test r2 when each bridge is left out')
 plt.show()
 
-# Q2: which days to deploy officers to catch the most people
+# Q2: can weather predict total bicyclists?
 
 weather = ['High Temp', 'Low Temp', 'Precipitation']
 X = df[weather].to_numpy()
